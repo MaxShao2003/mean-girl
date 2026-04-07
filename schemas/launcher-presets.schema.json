@@ -1,0 +1,248 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/mean-girl/schemas/launcher-presets.schema.json",
+  "title": "Mean Girl Launcher Presets",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "skill",
+    "defaults",
+    "commands",
+    "presets"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "type": "string"
+    },
+    "skill": {
+      "type": "object",
+      "required": [
+        "id",
+        "displayName",
+        "version",
+        "entrypoint"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "displayName": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "entrypoint": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "defaults": {
+      "type": "object",
+      "required": [
+        "mode",
+        "meanLevel",
+        "language",
+        "output",
+        "source",
+        "safety"
+      ],
+      "properties": {
+        "mode": {
+          "enum": ["auto", "rewrite", "chat"]
+        },
+        "meanLevel": {
+          "enum": ["low", "medium", "high"]
+        },
+        "language": {
+          "enum": ["auto", "zh", "en"]
+        },
+        "output": {
+          "enum": ["one-line", "standard", "variants", "conversation", "captions"]
+        },
+        "source": {
+          "enum": ["auto", "local", "public", "custom"]
+        },
+        "safety": {
+          "enum": ["standard", "strict"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "commands": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/command"
+      }
+    },
+    "presets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/preset"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "field": {
+      "type": "object",
+      "required": [
+        "id",
+        "label",
+        "type",
+        "required"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "type": {
+          "enum": ["text", "textarea", "select"]
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "placeholder": {
+          "type": "string"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "command": {
+      "type": "object",
+      "required": [
+        "id",
+        "label",
+        "description",
+        "starter",
+        "template",
+        "chips"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "starter": {
+          "type": "string"
+        },
+        "template": {
+          "type": "string"
+        },
+        "chips": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "preset": {
+      "type": "object",
+      "required": [
+        "id",
+        "label",
+        "mode",
+        "description",
+        "starter",
+        "template",
+        "chips",
+        "form",
+        "runtime"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": ["auto", "rewrite", "chat"]
+        },
+        "description": {
+          "type": "string"
+        },
+        "starter": {
+          "type": "string"
+        },
+        "template": {
+          "type": "string"
+        },
+        "chips": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "form": {
+          "type": "object",
+          "required": ["fields"],
+          "properties": {
+            "fields": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/field"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "runtime": {
+          "type": "object",
+          "required": [
+            "meanLevel",
+            "language",
+            "output",
+            "source",
+            "safety"
+          ],
+          "properties": {
+            "meanLevel": {
+              "enum": ["low", "medium", "high"]
+            },
+            "language": {
+              "enum": ["auto", "zh", "en"]
+            },
+            "output": {
+              "enum": ["one-line", "standard", "variants", "conversation", "captions"]
+            },
+            "source": {
+              "enum": ["auto", "local", "public", "custom"]
+            },
+            "safety": {
+              "enum": ["standard", "strict"]
+            },
+            "contextHint": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "$schema": "../schemas/launcher-presets.schema.json",
+  "schemaVersion": "1.1.0",
+  "skill": {
+    "id": "mean-girl",
+    "displayName": "Mean Girl",
+    "version": "0.2.0",
+    "entrypoint": "$mean-girl",
+    "description": "Rewrite or chat in a polished mean-girl voice."
+  },
+  "defaults": {
+    "mode": "auto",
+    "meanLevel": "medium",
+    "language": "auto",
+    "output": "standard",
+    "source": "auto",
+    "safety": "standard"
+  },
+  "commands": [
+    {
+      "id": "main-auto",
+      "label": "Mean Girl",
+      "description": "Main command. Auto-detect rewrite vs chat and default to medium.",
+      "starter": "Use $mean-girl \"她明明很假还装得很真诚\"",
+      "template": "Use $mean-girl \"<text>\"",
+      "chips": ["main", "auto", "medium"]
+    },
+    {
+      "id": "help",
+      "label": "Help",
+      "description": "Show the quick command guide and examples.",
+      "starter": "Use $mean-girl /help",
+      "template": "Use $mean-girl /help",
+      "chips": ["help", "guide"]
+    },
+    {
+      "id": "high-auto",
+      "label": "High",
+      "description": "Auto-detect mode and force high meanness.",
+      "starter": "Use $mean-girl /high \"她装得特别无辜\"",
+      "template": "Use $mean-girl /high \"<text>\"",
+      "chips": ["high", "auto"]
+    },
+    {
+      "id": "rewrite-explicit",
+      "label": "Rewrite",
+      "description": "Force rewrite mode.",
+      "starter": "Use $mean-girl /rewrite \"她总爱抢我风头\"",
+      "template": "Use $mean-girl /rewrite \"<text>\"",
+      "chips": ["rewrite", "explicit"]
+    },
+    {
+      "id": "chat-explicit",
+      "label": "Chat",
+      "description": "Force in-character chat mode.",
+      "starter": "Use $mean-girl /chat \"我前任又给我发消息了\"",
+      "template": "Use $mean-girl /chat \"<message>\"",
+      "chips": ["chat", "explicit"]
+    }
+  ],
+  "presets": [
+    {
+      "id": "auto-everyday",
+      "label": "Everyday Auto",
+      "mode": "auto",
+      "description": "Simplest preset. Infer mode and default to medium.",
+      "starter": "Use $mean-girl \"她明明很普通却很自信\"",
+      "template": "Use $mean-girl \"<text>\"",
+      "chips": ["auto", "everyday", "medium"],
+      "form": {
+        "fields": [
+          {
+            "id": "input",
+            "label": "Text",
+            "type": "textarea",
+            "required": true,
+            "placeholder": "Enter a sentence, message, or situation."
+          }
+        ]
+      },
+      "runtime": {
+        "meanLevel": "medium",
+        "language": "auto",
+        "output": "standard",
+        "source": "auto",
+        "safety": "standard",
+        "contextHint": "Default everyday entrypoint. Infer rewrite vs chat automatically."
+      }
+    },
+    {
+      "id": "rewrite-quick",
+      "label": "Quick Rewrite",
+      "mode": "rewrite",
+      "description": "Fast mean-girl rewrite with default settings.",
+      "starter": "Use $mean-girl /rewrite \"她明明很普通却很自信\"",
+      "template": "Use $mean-girl /rewrite /<mean-level> \"<text>\"",
+      "chips": ["rewrite", "quick", "medium"],
+      "form": {
+        "fields": [
+          {
+            "id": "meanLevel",
+            "label": "Mean Level",
+            "type": "select",
+            "required": true,
+            "options": ["low", "medium", "high"]
+          },
+          {
+            "id": "input",
+            "label": "Text",
+            "type": "textarea",
+            "required": true,
+            "placeholder": "Enter the sentence you want rewritten."
+          }
+        ]
+      },
+      "runtime": {
+        "meanLevel": "medium",
+        "language": "auto",
+        "output": "standard",
+        "source": "auto",
+        "safety": "standard"
+      }
+    },
+    {
+      "id": "rewrite-studio",
+      "label": "Studio Rewrite",
+      "mode": "rewrite",
+      "description": "Controlled rewrite preset with explicit knobs.",
+      "starter": "Use $mean-girl\nMode: rewrite\nMeanLevel: high\nLanguage: zh\nOutput: variants\nSource: auto\nInput: \"她总爱抢我风头\"",
+      "template": "Use $mean-girl\nMode: rewrite\nMeanLevel: <mean-level>\nLanguage: <language>\nOutput: variants\nSource: <source>\nSafety: <safety>\nContext: <optional scene>\nInput: \"<text>\"",
+      "chips": ["rewrite", "variants", "studio"],
+      "form": {
+        "fields": [
+          {
+            "id": "meanLevel",
+            "label": "Mean Level",
+            "type": "select",
+            "required": true,
+            "options": ["low", "medium", "high"]
+          },
+          {
+            "id": "input",
+            "label": "Text",
+            "type": "textarea",
+            "required": true,
+            "placeholder": "Enter the sentence, caption seed, or message to rewrite."
+          },
+          {
+            "id": "language",
+            "label": "Language",
+            "type": "select",
+            "required": true,
+            "options": ["auto", "zh", "en"]
+          }
+        ]
+      },
+      "runtime": {
+        "meanLevel": "high",
+        "language": "auto",
+        "output": "variants",
+        "source": "auto",
+        "safety": "standard",
+        "contextHint": "Use when the user wants multiple sharper rewrite options."
+      }
+    },
+    {
+      "id": "chat-one-line",
+      "label": "One-Line Chat",
+      "mode": "chat",
+      "description": "Short in-character reply.",
+      "starter": "Use $mean-girl /chat \"我前任又来找我了\"",
+      "template": "Use $mean-girl\nMode: chat\nMeanLevel: <mean-level>\nOutput: one-line\nInput: \"<message>\"",
+      "chips": ["chat", "one-line", "medium"],
+      "form": {
+        "fields": [
+          {
+            "id": "meanLevel",
+            "label": "Mean Level",
+            "type": "select",
+            "required": true,
+            "options": ["low", "medium", "high"]
+          },
+          {
+            "id": "input",
+            "label": "Message",
+            "type": "textarea",
+            "required": true,
+            "placeholder": "Enter the message the persona should respond to."
+          }
+        ]
+      },
+      "runtime": {
+        "meanLevel": "medium",
+        "language": "auto",
+        "output": "one-line",
+        "source": "auto",
+        "safety": "standard"
+      }
+    },
+    {
+      "id": "chat-scene",
+      "label": "Full Scene Chat",
+      "mode": "chat",
+      "description": "Multi-turn roleplay preset.",
+      "starter": "Use $mean-girl\nMode: chat\nMeanLevel: high\nLanguage: zh\nOutput: conversation\nContext: keep continuity, stay in character\nInput: \"她又在朋友圈阴阳我\"",
+      "template": "Use $mean-girl\nMode: chat\nMeanLevel: <mean-level>\nLanguage: <language>\nOutput: conversation\nSource: <source>\nSafety: <safety>\nContext: keep continuity, stay in character, reply as a stylish mean girl\nInput: \"<message>\"",
+      "chips": ["chat", "conversation", "roleplay"],
+      "form": {
+        "fields": [
+          {
+            "id": "meanLevel",
+            "label": "Mean Level",
+            "type": "select",
+            "required": true,
+            "options": ["low", "medium", "high"]
+          },
+          {
+            "id": "input",
+            "label": "Message",
+            "type": "textarea",
+            "required": true,
+            "placeholder": "Enter the next user turn in the scene."
+          },
+          {
+            "id": "language",
+            "label": "Language",
+            "type": "select",
+            "required": true,
+            "options": ["auto", "zh", "en"]
+          }
+        ]
+      },
+      "runtime": {
+        "meanLevel": "high",
+        "language": "auto",
+        "output": "conversation",
+        "source": "auto",
+        "safety": "standard",
+        "contextHint": "Use when the user wants multi-turn continuity and a much meaner persona."
+      }
+    },
+    {
+      "id": "workplace-shade",
+      "label": "HR-Safe Shade",
+      "mode": "rewrite",
+      "description": "Polished shade for office use.",
+      "starter": "Use $mean-girl\nMode: rewrite\nMeanLevel: low\nSafety: strict\nContext: workplace, polished, deniable\nInput: \"他又把我的成果说成团队自然产出\"",
+      "template": "Use $mean-girl\nMode: rewrite\nMeanLevel: low\nLanguage: <language>\nOutput: standard\nSource: <source>\nSafety: strict\nContext: workplace, polished, deniable, no profanity\nInput: \"<text>\"",
+      "chips": ["rewrite", "workplace", "safe", "low"],
+      "form": {
+        "fields": [
+          {
+            "id": "input",
+            "label": "Text",
+            "type": "textarea",
+            "required": true,
+            "placeholder": "Enter the workplace message you want sharpened safely."
+          }
+        ]
+      },
+      "runtime": {
+        "meanLevel": "low",
+        "language": "auto",
+        "output": "standard",
+        "source": "auto",
+        "safety": "strict",
+        "contextHint": "Use for HR-safe, deniable office shade."
+      }
+    },
+    {
+      "id": "caption-pack",
+      "label": "Caption Pack",
+      "mode": "rewrite",
+      "description": "Generate multiple caption-style outputs.",
+      "starter": "Use $mean-girl\nMode: rewrite\nMeanLevel: high\nOutput: captions\nInput: \"fake friend victory lap energy\"",
+      "template": "Use $mean-girl\nMode: rewrite\nMeanLevel: <mean-level>\nLanguage: <language>\nOutput: captions\nSource: <source>\nInput: \"<theme or sentence>\"",
+      "chips": ["rewrite", "captions", "social"],
+      "form": {
+        "fields": [
+          {
+            "id": "meanLevel",
+            "label": "Mean Level",
+            "type": "select",
+            "required": true,
+            "options": ["low", "medium", "high"]
+          },
+          {
+            "id": "input",
+            "label": "Theme",
+            "type": "textarea",
+            "required": true,
+            "placeholder": "Enter a caption theme, sentence, or social situation."
+          }
+        ]
+      },
+      "runtime": {
+        "meanLevel": "high",
+        "language": "auto",
+        "output": "captions",
+        "source": "auto",
+        "safety": "standard",
+        "contextHint": "Use for social posts, carousels, and sharper caption packs."
+      }
+    }
+  ]
+}

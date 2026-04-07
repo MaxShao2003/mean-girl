@@ -1,0 +1,19 @@
+# PowerShell
+*.ps1xml
+
+# Logs and temp output
+*.log
+*.tmp
+tmp/
+dist/
+release/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local env
+.env
+.env.*

@@ -1,0 +1,10 @@
+interface:
+  display_name: "Mean Girl"
+  short_description: "Rewrite or chat in mean-girl voice"
+  icon_small: "./assets/mean-girl-icon.svg"
+  icon_large: "./assets/mean-girl-logo.svg"
+  brand_color: "#CC2D66"
+  default_prompt: "Use $mean-girl for the main auto command, /high or /low to change intensity, and /help to see examples and usage."
+
+policy:
+  allow_implicit_invocation: true

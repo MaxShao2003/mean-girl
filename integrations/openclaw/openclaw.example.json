@@ -1,0 +1,14 @@
+{
+  "skills": {
+    "load": {
+      "extraDirs": [
+        "/absolute/path/to/a/folder-that-contains-mean-girl"
+      ]
+    },
+    "entries": {
+      "mean-girl": {
+        "enabled": true
+      }
+    }
+  }
+}

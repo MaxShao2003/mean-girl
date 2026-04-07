@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Mean Girl logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffb0c8"/>
+      <stop offset="100%" stop-color="#cc2d66"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" rx="40" fill="#fff7fa"/>
+  <rect x="24" y="24" width="592" height="272" rx="28" fill="url(#bg)"/>
+  <path d="M94 110 138 70l38 34 36-34 40 40-18 26-22-14-36 30-38-30-24 14Z" fill="#fff1f5"/>
+  <path d="M106 212c20-30 44-44 72-44s52 14 72 44c-14 26-38 40-72 40S120 238 106 212Z" fill="#fff1f5"/>
+  <path d="M138 208c12 10 25 15 40 15s28-5 40-15" fill="none" stroke="#cc2d66" stroke-linecap="round" stroke-width="10"/>
+  <text x="294" y="150" fill="#fff7fa" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700">Mean Girl</text>
+  <text x="294" y="198" fill="#ffe2eb" font-family="Georgia, 'Times New Roman', serif" font-size="25">Rewrite and chat in polished shade</text>
+</svg>

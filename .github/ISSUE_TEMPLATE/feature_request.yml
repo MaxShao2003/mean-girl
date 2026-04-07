@@ -1,0 +1,40 @@
+name: Feature Request
+description: Suggest a new capability, mode improvement, preset, or source integration.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature summary
+      placeholder: What do you want to add?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature area
+      options:
+        - rewrite
+        - chat
+        - bilingual quality
+        - public source strategy
+        - presets/schema
+        - packaging/docs
+        - validation/workflows
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case
+      placeholder: Why is this useful?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      placeholder: Describe the expected user experience.
+    validations:
+      required: true

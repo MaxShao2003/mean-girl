@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Mean Girl icon">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9ab8"/>
+      <stop offset="100%" stop-color="#c92c63"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <path d="M26 42 46 24l18 18 18-18 20 18-8 12-12-8-18 16-18-16-12 8Z" fill="#fff1f5" opacity=".95"/>
+  <path d="M34 84c8-11 18-16 30-16s22 5 30 16c-6 12-16 18-30 18S40 96 34 84Z" fill="#fff1f5"/>
+  <path d="M46 82c6 5 12 7 18 7s12-2 18-7" fill="none" stroke="#c92c63" stroke-linecap="round" stroke-width="6"/>
+</svg>

@@ -1,0 +1,469 @@
+[
+  {
+    "text": "That was definitely a choice with full confidence behind it.",
+    "tags": ["choice", "confidence", "fashion", "mistake"],
+    "pattern": "backhanded-praise",
+    "intensity": 2
+  },
+  {
+    "text": "I love how confidently you misunderstood the assignment.",
+    "tags": ["wrong", "mistake", "confident", "clueless"],
+    "pattern": "backhanded-praise",
+    "intensity": 3
+  },
+  {
+    "text": "You are so committed to the wrong point that it is almost admirable.",
+    "tags": ["argument", "wrong", "debate", "stubborn"],
+    "pattern": "bored-superiority",
+    "intensity": 3
+  },
+  {
+    "text": "That explanation answered a different question, but I respect the confidence.",
+    "tags": ["confused", "argument", "logic", "reply"],
+    "pattern": "velvet-knife",
+    "intensity": 2
+  },
+  {
+    "text": "You bring such unexpected energy to avoiding accountability.",
+    "tags": ["accountability", "excuse", "deflection", "messy"],
+    "pattern": "faux-concern",
+    "intensity": 3
+  },
+  {
+    "text": "I did not call it a bad idea; I let the silence do that.",
+    "tags": ["bad idea", "dismissal", "silence", "judgment"],
+    "pattern": "immaculate-exit",
+    "intensity": 3
+  },
+  {
+    "text": "It is cute how you thought that would land.",
+    "tags": ["embarrassing", "flop", "comeback", "failed"],
+    "pattern": "social-demotion",
+    "intensity": 4
+  },
+  {
+    "text": "I support your journey toward self-awareness from a safe distance.",
+    "tags": ["self awareness", "distance", "fake friend", "messy"],
+    "pattern": "faux-concern",
+    "intensity": 2
+  },
+  {
+    "text": "Some people have timing. You have determination.",
+    "tags": ["timing", "awkward", "late", "embarrassing"],
+    "pattern": "velvet-knife",
+    "intensity": 2
+  },
+  {
+    "text": "It is impressive to be both loud and unclear.",
+    "tags": ["loud", "confused", "argument", "attention"],
+    "pattern": "bored-superiority",
+    "intensity": 4
+  },
+  {
+    "text": "You always arrive with a plot twist no one asked for.",
+    "tags": ["drama", "messy", "chaos", "attention"],
+    "pattern": "social-demotion",
+    "intensity": 2
+  },
+  {
+    "text": "I appreciate the effort; clarity just could not make it tonight.",
+    "tags": ["unclear", "reply", "logic", "speech"],
+    "pattern": "velvet-knife",
+    "intensity": 2
+  },
+  {
+    "text": "The audacity is beautifully moisturized.",
+    "tags": ["audacity", "confidence", "fashion", "caption"],
+    "pattern": "velvet-knife",
+    "intensity": 2
+  },
+  {
+    "text": "Not wrong enough to be interesting, just wrong enough to be inconvenient.",
+    "tags": ["wrong", "annoying", "argument", "reply"],
+    "pattern": "bored-superiority",
+    "intensity": 4
+  },
+  {
+    "text": "I would explain it, but you seem deeply attached to the confusion.",
+    "tags": ["confused", "argument", "logic", "stubborn"],
+    "pattern": "bored-superiority",
+    "intensity": 4
+  },
+  {
+    "text": "The confidence is designer. The reasoning is clearance rack.",
+    "tags": ["confidence", "logic", "cheap", "fashion"],
+    "pattern": "velvet-knife",
+    "intensity": 4
+  },
+  {
+    "text": "That is a premium level of denial.",
+    "tags": ["denial", "excuse", "avoidance", "messy"],
+    "pattern": "bored-superiority",
+    "intensity": 3
+  },
+  {
+    "text": "It is giving apology drafted by committee and approved by nobody.",
+    "tags": ["apology", "fake", "excuse", "text"],
+    "pattern": "backhanded-praise",
+    "intensity": 3
+  },
+  {
+    "text": "She has the kind of sincerity that checks who is watching first.",
+    "tags": ["fake friend", "fake", "sincerity", "girl"],
+    "pattern": "faux-concern",
+    "intensity": 3
+  },
+  {
+    "text": "He speaks with the conviction of someone who has never met a fact he could not ignore.",
+    "tags": ["argument", "fact", "logic", "man"],
+    "pattern": "bored-superiority",
+    "intensity": 4
+  },
+  {
+    "text": "This outfit says main character; the details say rehearsal.",
+    "tags": ["fashion", "outfit", "style", "appearance"],
+    "pattern": "backhanded-praise",
+    "intensity": 3
+  },
+  {
+    "text": "The message was clear. The motive arrived wearing sunglasses.",
+    "tags": ["passive aggressive", "motive", "shade", "text"],
+    "pattern": "velvet-knife",
+    "intensity": 2
+  },
+  {
+    "text": "If elegance had a waiting list, that line would still be outside.",
+    "tags": ["caption", "elegance", "insult", "style"],
+    "pattern": "social-demotion",
+    "intensity": 4
+  },
+  {
+    "text": "You are not hard to read, just difficult to respect in this chapter.",
+    "tags": ["respect", "relationship", "dismissal", "text"],
+    "pattern": "velvet-knife",
+    "intensity": 4
+  },
+  {
+    "text": "I admire how you turned a tiny issue into a personality.",
+    "tags": ["drama", "overreacting", "messy", "attention"],
+    "pattern": "backhanded-praise",
+    "intensity": 4
+  },
+  {
+    "text": "That was less a reply and more a cry for better editing.",
+    "tags": ["reply", "text", "unclear", "messy"],
+    "pattern": "bored-superiority",
+    "intensity": 3
+  },
+  {
+    "text": "You do not need a comeback; you need better timing and softer lighting.",
+    "tags": ["comeback", "flop", "fashion", "caption"],
+    "pattern": "social-demotion",
+    "intensity": 3
+  },
+  {
+    "text": "That energy belongs in a draft folder, not in public.",
+    "tags": ["post", "caption", "embarrassing", "social"],
+    "pattern": "immaculate-exit",
+    "intensity": 3
+  },
+  {
+    "text": "You brought urgency to a topic that did not ask for it.",
+    "tags": ["dramatic", "overreacting", "argument", "attention"],
+    "pattern": "bored-superiority",
+    "intensity": 2
+  },
+  {
+    "text": "I see the vision. I also see why it should have stayed private.",
+    "tags": ["fashion", "idea", "post", "embarrassing"],
+    "pattern": "backhanded-praise",
+    "intensity": 3
+  },
+  {
+    "text": "She has the kind of loyalty that expires the moment attention walks in.",
+    "tags": ["fake friend", "betrayal", "attention", "girl"],
+    "pattern": "faux-concern",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "That apology arrived dressed for accountability and still forgot the part where it means anything.",
+    "tags": ["apology", "fake", "excuse", "accountability"],
+    "pattern": "backhanded-praise",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "The confidence is loud because competence never made it to the venue.",
+    "tags": ["confidence", "competence", "attention", "flop"],
+    "pattern": "velvet-knife",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "You keep mistaking visibility for influence, which is adorable until it becomes public.",
+    "tags": ["attention", "influence", "social", "embarrassing"],
+    "pattern": "social-demotion",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "It is not that you are hard to understand; it is that the logic keeps filing for divorce.",
+    "tags": ["logic", "confused", "argument", "reply"],
+    "pattern": "velvet-knife",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "Some friendships are real. Yours just prefers witnesses.",
+    "tags": ["fake friend", "social", "betrayal", "performance"],
+    "pattern": "faux-concern",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "That outfit has ambition. Coordination unfortunately declined the invitation.",
+    "tags": ["outfit", "fashion", "style", "appearance"],
+    "pattern": "backhanded-praise",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "You speak like facts are optional and dignity is a group project.",
+    "tags": ["logic", "argument", "fact", "dignity"],
+    "pattern": "bored-superiority",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "I would call it a comeback, but it arrived dead and overdressed.",
+    "tags": ["comeback", "flop", "embarrassing", "performance"],
+    "pattern": "social-demotion",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "The only thing more aggressive than the attitude is the lack of self-awareness.",
+    "tags": ["attitude", "ego", "self awareness", "messy"],
+    "pattern": "bored-superiority",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "That fake concern has excellent posture for something so obviously performative.",
+    "tags": ["fake", "concern", "performance", "shade"],
+    "pattern": "faux-concern",
+    "intensity": 5,
+    "meanLevel": "medium"
+  },
+  {
+    "text": "You are not intimidating, just unusually committed to being publicly incorrect.",
+    "tags": ["argument", "wrong", "public", "confidence"],
+    "pattern": "velvet-knife",
+    "intensity": 4,
+    "meanLevel": "medium"
+  },
+  {
+    "text": "她不是天真，她只是很会把心机包装成无辜。",
+    "tags": ["fake friend", "innocent act", "girl", "performance"],
+    "pattern": "faux-concern",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "她每次出现都像在提醒大家，热闹和分量不是一回事。",
+    "tags": ["attention", "social", "girl", "status"],
+    "pattern": "social-demotion",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "这不是会说话，这是把刻薄修得像礼貌。",
+    "tags": ["passive aggressive", "shade", "speech", "polite"],
+    "pattern": "velvet-knife",
+    "intensity": 4,
+    "meanLevel": "medium"
+  },
+  {
+    "text": "我欣赏她那种一开口就把教养请出去的稳定发挥。",
+    "tags": ["girl", "messy", "argument", "attention"],
+    "pattern": "backhanded-praise",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "她的真诚很会挑场合，基本只在有观众的时候上线。",
+    "tags": ["fake friend", "sincerity", "performance", "social"],
+    "pattern": "faux-concern",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "这条回复不是没礼貌，是太努力想显得自己有分量。",
+    "tags": ["reply", "argument", "status", "speech"],
+    "pattern": "bored-superiority",
+    "intensity": 4,
+    "meanLevel": "medium"
+  },
+  {
+    "text": "她的优越感总是先到，实力通常堵在路上。",
+    "tags": ["confidence", "ego", "competence", "girl"],
+    "pattern": "velvet-knife",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "有些人是发言，她比较像把情绪包装后投放出来。",
+    "tags": ["speech", "emotion", "messy", "social"],
+    "pattern": "bored-superiority",
+    "intensity": 4,
+    "meanLevel": "medium"
+  },
+  {
+    "text": "这不是赢了，这只是把尴尬穿得很有自信。",
+    "tags": ["winning", "confidence", "embarrassing", "social"],
+    "pattern": "backhanded-praise",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "I hope she gets everything she performs for, including the consequences.",
+    "tags": ["faux concern", "performance", "girl", "consequence"],
+    "pattern": "faux-concern",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "That was so brave of her, considering the facts were in the room.",
+    "tags": ["backhanded praise", "argument", "facts", "girl"],
+    "pattern": "backhanded-praise",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "I love a woman with confidence. Competence would have been a charming accessory.",
+    "tags": ["confidence", "competence", "girl", "status"],
+    "pattern": "backhanded-praise",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "She does not intimidate me. She just makes subtlety look unemployed.",
+    "tags": ["girl", "intimidation", "subtlety", "messy"],
+    "pattern": "smiling-malice",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "That was incredibly polished for something with so little actual weight.",
+    "tags": ["reply", "speech", "status", "smiling malice"],
+    "pattern": "smiling-malice",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "She has a gift for arriving overdressed to her own lack of relevance.",
+    "tags": ["girl", "status", "irrelevant", "social demotion"],
+    "pattern": "social-demotion",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "What a thoughtful attempt. Shame the judgment never made the trip.",
+    "tags": ["backhanded praise", "judgment", "reply", "shade"],
+    "pattern": "backhanded-praise",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "I am sure she meant well. It is just unfortunate how rarely that improves the result.",
+    "tags": ["faux concern", "girl", "mistake", "outcome"],
+    "pattern": "faux-concern",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "He has the kind of confidence people mistake for substance when they are distracted.",
+    "tags": ["man", "confidence", "substance", "social"],
+    "pattern": "velvet-knife",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "That explanation had terrific lighting. A point would have completed the scene.",
+    "tags": ["reply", "logic", "speech", "backhanded praise"],
+    "pattern": "backhanded-praise",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "她真是细心，连自己的难堪都能包装得像态度。",
+    "tags": ["girl", "smiling malice", "social", "embarrassing"],
+    "pattern": "smiling-malice",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "我相信她不是故意的，她只是稳定地把分寸感处理得像一次性用品。",
+    "tags": ["faux concern", "girl", "manners", "messy"],
+    "pattern": "faux-concern",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "这句回得挺完整的，可惜体面没跟上。",
+    "tags": ["reply", "smiling malice", "text", "social"],
+    "pattern": "smiling-malice",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "她真的很努力在发光，只是内容总比气势晚到。",
+    "tags": ["girl", "confidence", "attention", "backhanded praise"],
+    "pattern": "backhanded-praise",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "我很欣赏她那种把没有分量说得像有排场的能力。",
+    "tags": ["girl", "status", "speech", "social demotion"],
+    "pattern": "social-demotion",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "她那种关心很讲究，善意总是最后一个到场。",
+    "tags": ["fake friend", "concern", "faux concern", "girl"],
+    "pattern": "faux-concern",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "那不叫夸奖，那叫把轻视修成比较好入口的语气。",
+    "tags": ["backhanded praise", "girl", "shade", "speech"],
+    "pattern": "backhanded-praise",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "她讲话确实不重，只是每个字都很想站到别人头上。",
+    "tags": ["girl", "status", "speech", "social demotion"],
+    "pattern": "smiling-malice",
+    "intensity": 6,
+    "meanLevel": "high"
+  },
+  {
+    "text": "她每次假客气都很完整，完整到礼貌反而像道具。",
+    "tags": ["fake concern", "polite", "girl", "smiling malice"],
+    "pattern": "smiling-malice",
+    "intensity": 5,
+    "meanLevel": "high"
+  },
+  {
+    "text": "我很佩服她，能把没分量的话说得像在发通知。",
+    "tags": ["girl", "status", "speech", "social demotion"],
+    "pattern": "social-demotion",
+    "intensity": 6,
+    "meanLevel": "high"
+  }
+]
