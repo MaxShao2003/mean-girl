@@ -9,7 +9,7 @@
 [![Codex](https://img.shields.io/badge/Codex-supported-10a37f.svg)](./docs/codex.md)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-supported-d97706.svg)](./docs/claude-code.md)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-supported-2563eb.svg)](./docs/openclaw.md)
-[![Language](https://img.shields.io/badge/README-ZH%20default-ec4899.svg)](./README.md)
+
 
 > 把直白的话，说得更漂亮一点。也更毒一点。
 
@@ -20,11 +20,6 @@
 ---
 
 #  Skill
-
-
-
-
-
 
 
 如果你想做一个真正可安装、可复用、可开源分发的 mean-girl 风格 skill，  
@@ -76,7 +71,7 @@
 
 ### 2. Chat
 
-让用户直接和一个 mean-girl persona 对话。
+让用户直接和一个 mean-girl person 对话。
 
 它适合这些场景：
 
